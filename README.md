@@ -355,5 +355,5 @@ For questions or support, please open an issue in the GitHub repository.
 
 **⚠️ Disclaimer**: This is a demo trading platform for educational purposes. Do not use it for real financial transactions without proper security audits and compliance measures.
 
-**Made with ❤️ by the Trading Platform Team**
+**Made with ❤️ by UDDIT**
 
