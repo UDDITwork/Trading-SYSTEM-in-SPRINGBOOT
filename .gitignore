@@ -1,0 +1,24 @@
+# Root level gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Local setup instructions (may contain sensitive info)
+Local Machine Setup.txt
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
